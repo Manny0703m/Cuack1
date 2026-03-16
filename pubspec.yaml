@@ -1,0 +1,29 @@
+name: cuack
+description: "A new Flutter project."
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Iconos estilo iOS
+  cupertino_icons: ^1.0.8
+
+  # --- ESTAS SON LAS LIBRERÍAS QUE AGREGAMOS PARA EL MAPA ---
+  flutter_map: ^7.0.0     # El motor del mapa gratuito
+  latlong2: ^0.9.1        # Para manejar coordenadas GPS
+  http: ^1.1.0              # Para hacer solicitudes HTTP
+  # ----------------------------------------------------------
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
